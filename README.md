@@ -2,6 +2,7 @@
 
 - **By:** Selena Chik
 - **Program:** Khan Academy Strategic Partnerships & Growth Externship, run by Extern
+- **Dates:** December 2026 to January 2027
 - **Tools:** Google Slides, Google Sheets, HTML, Claude
 
 **[See all four projects on the live site](https://selenachik.github.io/Khan-Academy-Strategic-Partnerships-and-Growth-Externship/)**
