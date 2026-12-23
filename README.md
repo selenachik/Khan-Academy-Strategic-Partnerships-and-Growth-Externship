@@ -1,8 +1,8 @@
 # Khan Academy Strategic Partnerships & Growth Externship
 
-**By:** Selena Chik
-**Program:** Khan Academy Strategic Partnerships & Growth Externship, run by Extern
-**Tools:** Google Slides, Google Sheets, HTML, Claude (AI co-pilot)
+- **By:** Selena Chik
+- **Program:** Khan Academy Strategic Partnerships & Growth Externship, run by Extern
+- **Tools:** Google Slides, Google Sheets, HTML, Claude (AI co-pilot)
 
 **[See all four projects on the live site](https://selenachik.github.io/Khan-Academy-Strategic-Partnerships-and-Growth-Externship/)**
 
